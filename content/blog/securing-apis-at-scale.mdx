@@ -1,0 +1,33 @@
+---
+title: "Five patterns for securing APIs at scale"
+summary: "As your surface area grows, so does your risk. These five patterns help you keep APIs secure without slowing your team down."
+publishedAt: "2025-01-08"
+image: "/images/feature-image-02.png"
+author: "Alex Rivera"
+authorRole: "Security Engineer"
+authorImg: "/images/customer-avatar-02.jpg"
+---
+
+Every new endpoint is a new door into your system. As teams ship faster, the number of doors grows quickly — and so does the chance that one is left unlocked. Here are five patterns we recommend to every team scaling their API surface.
+
+## 1. Authenticate everything
+
+Treat every request as untrusted until proven otherwise. Use short-lived tokens, rotate secrets regularly, and never rely on network location as a substitute for authentication.
+
+## 2. Enforce least privilege
+
+Scopes and roles should grant the minimum access required. A read token should never be able to write, and an internal service should not hold customer-level permissions.
+
+## 3. Validate at the edge
+
+Reject malformed input as early as possible. Schema validation at the gateway stops bad data before it reaches your business logic.
+
+## 4. Rate limit by default
+
+Every public endpoint should have sensible limits. Rate limiting protects you from abuse and from accidental self-inflicted load.
+
+## 5. Observe continuously
+
+You cannot secure what you cannot see. Log access, monitor anomalies, and alert on unusual patterns so you can respond before a problem becomes an incident.
+
+Adopt these patterns early and security becomes a habit rather than a scramble.
